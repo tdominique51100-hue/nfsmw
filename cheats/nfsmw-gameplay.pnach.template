@@ -12,7 +12,7 @@
 //   valeur : hexadécimal, 8 chiffres pour un word
 //
 // Installation (sur Batocera) :
-//   batocera/install_batocera.sh cheats cheats/nfsmw-gameplay.pnach SLUS-21267 <CRC>
+//   batocera/install_batocera.sh cheats cheats/nfsmw-gameplay.pnach SLES-53857 <CRC>
 // Le CRC s'affiche dans le journal PCSX2 au lancement du jeu
 // (/userdata/system/logs/ : ligne "Game CRC").
 // Chaque bloc [ ] apparaît comme un patch activable séparément dans PCSX2.

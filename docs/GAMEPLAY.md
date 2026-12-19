@@ -56,7 +56,7 @@ Installation :
 
 ```bash
 cp cheats/nfsmw-gameplay.pnach.template cheats/nfsmw-gameplay.pnach   # puis édite
-batocera/install_batocera.sh cheats cheats/nfsmw-gameplay.pnach SLUS-21267 <CRC>
+batocera/install_batocera.sh cheats cheats/nfsmw-gameplay.pnach SLES-53857 <CRC>
 ```
 
 Le CRC du jeu figure dans le journal de PCSX2 au lancement (`/userdata/system/logs/`).

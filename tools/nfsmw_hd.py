@@ -11,8 +11,8 @@ Sous-commandes :
 
 Exemple :
   python3 tools/nfsmw_hd.py upscale \
-      --dumps   /userdata/system/configs/PCSX2/textures/SLUS-21267/dumps \
-      --out     ./pack/SLUS-21267/replacements \
+      --dumps   /userdata/system/configs/PCSX2/textures/SLES-53857/dumps \
+      --out     ./pack/SLES-53857/replacements \
       --scale 4 --max-size 2048
 """
 from __future__ import annotations

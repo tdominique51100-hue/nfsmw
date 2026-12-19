@@ -59,7 +59,7 @@ PY
 
 cmd_profile() {
     local rom="${1:-}" preset="${2:-ultra}" res blend
-    [ -n "$rom" ] || die "donne le nom exact du fichier ISO (ex. \"Need for Speed - Most Wanted (USA).iso\")"
+    [ -n "$rom" ] || die "donne le nom exact du fichier ISO (ex. \"Need for Speed - Most Wanted (Europe).iso\")"
     case "$preset" in
         ultra) res=6; blend=3 ;;
         high)  res=4; blend=2 ;;

@@ -30,7 +30,7 @@ tests/                            tests du script de textures (pytest)
 | ISO | Dans `/userdata/roms/ps2/`, copié depuis ton disque. Le format `.chd` marche aussi |
 | BIOS PS2 | Dans `/userdata/bios/`, extrait de ta console |
 | GPU | Vulkan obligatoire. Le profil `ultra` (6x) vise une carte de gamme RTX 3070 / RX 6800 ou mieux |
-| Serial | Affiché dans la fiche du jeu. En général `SLUS-21267` (US) ou `SLES-53857` (EU) : **vérifie le tien** |
+| Serial | Version européenne (PAL) : en général `SLES-53857`, mais il existe plusieurs éditions PAL. **Lis le tien** dans la fiche du jeu et remplace-le partout dans les commandes |
 
 Accès au terminal de Batocera : en SSH (`ssh root@batocera.local`), ou en copiant ce dossier
 dans le partage réseau `\\BATOCERA\share`, qui correspond à `/userdata` sur la machine.
@@ -45,7 +45,7 @@ chmod +x batocera/install_batocera.sh
 Lance le jeu **une fois** pour que PCSX2 crée sa configuration, quitte, puis :
 
 ```bash
-batocera/install_batocera.sh profile "Need for Speed - Most Wanted (USA).iso" ultra
+batocera/install_batocera.sh profile "Need for Speed - Most Wanted (Europe).iso" ultra
 ```
 
 Mets le **nom exact** de ton fichier, tel qu'il apparaît dans `/userdata/roms/ps2/`.
@@ -68,7 +68,18 @@ Ce que le profil active :
 
 Chaque fichier modifié est sauvegardé en `*.bak-<date>`. Relancer la commande remplace le bloc,
 elle ne crée pas de doublon.
-Vérifier : `batocera/install_batocera.sh status SLUS-21267`.
+Vérifier : `batocera/install_batocera.sh status SLES-53857`.
+
+### Version européenne (PAL, en français) : à savoir
+
+- **50 / 60 Hz** : si le jeu te propose de choisir l'affichage au démarrage, prends **60 Hz**.
+  Le jeu est plus fluide et réagit mieux. En 50 Hz, il tourne plus lentement et saccade sur un écran 60 Hz.
+- **Patches widescreen et anti-entrelacement** : PCSX2 les choisit selon le CRC de **ta** version.
+  Si l'image reste étirée en 16:9 au lieu d'être vraiment élargie, c'est qu'il n'y a pas de patch
+  pour ton édition PAL. Mets alors le format d'image sur 4:3 (`pcsx2_ratio=4:3`) : l'image sera exacte, avec des bandes noires.
+- **Textures** : le pack HD est lié au serial. Il se range dans `textures/SLES-…/replacements`, et un pack
+  fait pour la version US ne se chargerait pas. Les menus et le HUD en français font partie des dumps :
+  pense à `--ui-glob` (étape 3) pour que le texte reste net.
 
 > Si un réglage pose problème, l'option correspondante est aussi accessible depuis l'interface de
 > Batocera : options avancées du jeu (appui long sur le jeu), rubrique PCSX2.
@@ -93,7 +104,7 @@ Puis :
 
 ```bash
 batocera/install_batocera.sh dump off
-batocera/install_batocera.sh status SLUS-21267   # nombre de textures enregistrées
+batocera/install_batocera.sh status SLES-53857   # nombre de textures enregistrées
 ```
 
 Le dossier des dumps est affiché par `status`, en général `/userdata/system/configs/PCSX2/textures/<SERIAL>/dumps`.
@@ -110,8 +121,8 @@ dans ton `PATH`. Sans lui, le script passe sur un agrandissement Lanczos avec re
 ```bash
 pip install pillow
 python3 tools/nfsmw_hd.py upscale \
-    --dumps /userdata/system/configs/PCSX2/textures/SLUS-21267/dumps \
-    --out   ./pack/SLUS-21267/replacements \
+    --dumps /userdata/system/configs/PCSX2/textures/SLES-53857/dumps \
+    --out   ./pack/SLES-53857/replacements \
     --scale 4 --max-size 2048
 ```
 
@@ -136,7 +147,7 @@ dans GIMP ou Photoshop, en gardant **exactement le même nom de fichier**.
 Installation du pack :
 
 ```bash
-batocera/install_batocera.sh textures SLUS-21267 ./pack/SLUS-21267/replacements
+batocera/install_batocera.sh textures SLES-53857 ./pack/SLES-53857/replacements
 ```
 
 ## 4. Gameplay
