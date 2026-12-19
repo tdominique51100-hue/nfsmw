@@ -1,0 +1,25 @@
+# Profil par jeu NFS Most Wanted HD (clés vérifiées sur pcsx2.emulator.yml de Batocera, PCSX2 v2.9)
+ps2["@ROM@"].emulator=pcsx2
+ps2["@ROM@"].core=pcsx2
+ps2["@ROM@"].pcsx2_gfxbackend=14
+ps2["@ROM@"].pcsx2_resolution=@RES@
+ps2["@ROM@"].pcsx2_anisotropic_filtering=16
+ps2["@ROM@"].pcsx2_texture_filtering=2
+ps2["@ROM@"].pcsx2_trilinear_filtering=1
+ps2["@ROM@"].pcsx2_mipmapping=1
+ps2["@ROM@"].pcsx2_blending=@BLEND@
+ps2["@ROM@"].pcsx2_dithering=2
+ps2["@ROM@"].pcsx2_fxaa=false
+ps2["@ROM@"].pcsx2_texture_loading=2
+ps2["@ROM@"].pcsx2_texture_replacements=true
+ps2["@ROM@"].pcsx2_ratio=16:9
+ps2["@ROM@"].pcsx2_fmv_ratio=Off
+ps2["@ROM@"].pcsx2_EnableWideScreenPatches=true
+ps2["@ROM@"].pcsx2_interlacing_patches=true
+ps2["@ROM@"].pcsx2_deinterlacing=8
+ps2["@ROM@"].pcsx2_bilinear_filtering=2
+ps2["@ROM@"].pcsx2_blur=true
+ps2["@ROM@"].pcsx2_vsync=true
+ps2["@ROM@"].pcsx2_cheats=true
+ps2["@ROM@"].pcsx2_fastboot=0
+ps2["@ROM@"].bezel=none

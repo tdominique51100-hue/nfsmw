@@ -1,0 +1,10 @@
+# Textures générées à partir du jeu : ne jamais les publier
+pack/
+dumps/
+replacements/
+*.iso
+*.chd
+*.pnach
+!cheats/*.pnach.template
+__pycache__/
+.pytest_cache/
