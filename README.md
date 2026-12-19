@@ -17,6 +17,7 @@ batocera/nfsmw-hd.conf.template   réglages PCSX2 du profil (clés Batocera vér
 tools/nfsmw_hd.py                 dumps -> textures HD (Real-ESRGAN ou repli Lanczos)
 cheats/nfsmw-gameplay.pnach.template  modèle de patches gameplay
 docs/GAMEPLAY.md                  jouabilité : manette, volant, fluidité, cheats
+docs/tuto-installation.pdf        tutoriel d'installation pas à pas (PDF)
 tests/                            tests du script de textures (pytest)
 ```
 
