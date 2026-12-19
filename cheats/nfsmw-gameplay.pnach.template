@@ -1,0 +1,41 @@
+// =========================================================================
+// NFS Most Wanted (PS2) : patches gameplay. MODÈLE À COMPLÉTER.
+// =========================================================================
+// Aucune adresse n'est fournie ici volontairement : elles diffèrent selon la
+// version (US / EU / JP) et des valeurs fausses peuvent planter le jeu ou
+// corrompre la sauvegarde. Trouve-les avec la recherche de mémoire de PCSX2
+// (voir docs/GAMEPLAY.md), puis remplace les XXXXXXXX ci-dessous.
+//
+// Format d'une ligne :  patch=<quand>,EE,<adresse>,<taille>,<valeur>
+//   quand  : 1 = appliqué en continu (chaque image), 0 = une fois au démarrage
+//   taille : byte | short | word (32 bits) | extended
+//   valeur : hexadécimal, 8 chiffres pour un word
+//
+// Installation (sur Batocera) :
+//   batocera/install_batocera.sh cheats cheats/nfsmw-gameplay.pnach SLUS-21267 <CRC>
+// Le CRC s'affiche dans le journal PCSX2 au lancement du jeu
+// (/userdata/system/logs/ : ligne "Game CRC").
+// Chaque bloc [ ] apparaît comme un patch activable séparément dans PCSX2.
+// =========================================================================
+
+gametitle=Need for Speed: Most Wanted (patches perso)
+
+[Argent bloqué (carrière)]
+author=toi
+description=Garde l'argent de la carrière à une valeur fixe.
+//patch=1,EE,XXXXXXXX,word,000F4240   // 1 000 000
+
+[Niveau de recherche bloqué]
+author=toi
+description=Empêche le niveau d'avis de recherche (heat) de monter.
+//patch=1,EE,XXXXXXXX,word,00000001
+
+[Nitro illimitée]
+author=toi
+description=Remplit la jauge de nitro en continu.
+//patch=1,EE,XXXXXXXX,word,XXXXXXXX   // valeur "jauge pleine" relevée en jeu
+
+[Speedbreaker illimité]
+author=toi
+description=Remplit la jauge de ralenti en continu.
+//patch=1,EE,XXXXXXXX,word,XXXXXXXX
